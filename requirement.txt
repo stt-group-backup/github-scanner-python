@@ -1,0 +1,7 @@
+Django==2.1.0
+Flask==1.0.0
+requests==2.20.0
+PyYAML==3.13
+Pillow==5.2.0
+numpy==1.15.0
+click==6.7
